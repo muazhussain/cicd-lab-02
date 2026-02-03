@@ -14,8 +14,8 @@ jobs:
         uses: actions/checkout@v6
       - name: Build steps
         run: |
-          echo: "Building the application..."
-          echo: "Build completed successfully!"
+          echo "Building the application..."
+          echo "Build completed successfully!"
   
   test:
     name: Run Tests
@@ -25,7 +25,7 @@ jobs:
       - name: Run tests
         run: |
           echo "Running tests..."
-          echo: "All tests passed!"
+          echo "All tests passed!"
     
   deploy:
     name: Deploy Application
